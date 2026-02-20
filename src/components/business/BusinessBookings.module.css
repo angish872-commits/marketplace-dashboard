@@ -1,0 +1,305 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    animation: fadeIn 0.5s ease-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.header {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: white;
+}
+
+.subtitle {
+    color: #94a3b8;
+    font-size: 0.875rem;
+}
+
+/* Filters Section */
+.filters {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 0.75rem;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+@media (min-width: 768px) {
+    .filters {
+        flex-direction: row;
+        align-items: center;
+    }
+}
+
+.searchWrapper {
+    flex: 1;
+    position: relative;
+}
+
+.searchIcon {
+    position: absolute;
+    left: 0.75rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #94a3b8;
+    width: 1rem;
+    height: 1rem;
+}
+
+.searchInput {
+    width: 100%;
+    background: rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 0.5rem;
+    padding: 0.5rem 1rem 0.5rem 2.5rem;
+    color: white;
+    transition: all 0.2s;
+}
+
+.searchInput:focus {
+    outline: none;
+    border-color: #6366f1;
+}
+
+.filterControls {
+    display: flex;
+    gap: 1rem;
+}
+
+.selectInput,
+.dateInput {
+    background: rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: white;
+    border-radius: 0.5rem;
+    padding: 0.5rem 1rem;
+    transition: border-color 0.2s;
+}
+
+.selectInput:focus,
+.dateInput:focus {
+    outline: none;
+    border-color: #6366f1;
+}
+
+/* Bookings List */
+.bookingList {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.bookingCard {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 0.75rem;
+    padding: 1rem;
+    transition: all 0.2s;
+    cursor: pointer;
+}
+
+.bookingCard:hover {
+    background: rgba(255, 255, 255, 0.08);
+    transform: translateY(-2px);
+    border-color: rgba(99, 102, 241, 0.3);
+}
+
+.bookingContent {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+    .bookingContent {
+        flex-direction: row;
+        align-items: center;
+    }
+}
+
+/* Date Box */
+.dateBox {
+    flex-shrink: 0;
+    background: rgba(99, 102, 241, 0.1);
+    border: 1px solid rgba(99, 102, 241, 0.2);
+    border-radius: 0.75rem;
+    padding: 0.75rem;
+    text-align: center;
+    min-width: 5rem;
+}
+
+.dateMonth {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: #818cf8;
+    text-transform: uppercase;
+}
+
+.dateDay {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: white;
+    line-height: 1;
+}
+
+/* Booking Info */
+.infoSection {
+    flex: 1;
+    text-align: center;
+}
+
+@media (min-width: 768px) {
+    .infoSection {
+        text-align: left;
+    }
+}
+
+.serviceRow {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.25rem;
+}
+
+@media (min-width: 768px) {
+    .serviceRow {
+        flex-direction: row;
+        align-items: center;
+    }
+}
+
+.serviceName {
+    font-size: 1.125rem;
+    font-weight: 700;
+    color: white;
+}
+
+.detailsRow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    color: #94a3b8;
+    font-size: 0.875rem;
+    margin-bottom: 0.5rem;
+}
+
+@media (min-width: 768px) {
+    .detailsRow {
+        justify-content: flex-start;
+    }
+}
+
+.customerName {
+    color: white;
+    font-weight: 500;
+}
+
+.bookingId {
+    font-family: monospace;
+    font-size: 0.875rem;
+    color: #64748b;
+}
+
+.dotSeparator {
+    width: 0.25rem;
+    height: 0.25rem;
+    background-color: #475569;
+    /* Slate 600 */
+    border-radius: 9999px;
+}
+
+/* Amount & Actions */
+.actionSection {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+    .actionSection {
+        justify-content: flex-end;
+    }
+}
+
+.amount {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: white;
+}
+
+.moreButton {
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+    color: #94a3b8;
+    transition: all 0.2s;
+}
+
+.moreButton:hover {
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+}
+
+/* Status Badges */
+.badge {
+    padding: 0.125rem 0.75rem;
+    border-radius: 9999px;
+    font-size: 0.75rem;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+}
+
+.confirmed {
+    background: rgba(34, 197, 94, 0.2);
+    color: #4ade80;
+    border: 1px solid rgba(34, 197, 94, 0.2);
+}
+
+.pending {
+    background: rgba(245, 158, 11, 0.2);
+    color: #fbbf24;
+    border: 1px solid rgba(245, 158, 11, 0.2);
+}
+
+.completed {
+    background: rgba(59, 130, 246, 0.2);
+    color: #60a5fa;
+    border: 1px solid rgba(59, 130, 246, 0.2);
+}
+
+.cancelled {
+    background: rgba(239, 68, 68, 0.2);
+    color: #f87171;
+    border: 1px solid rgba(239, 68, 68, 0.2);
+}
+
+.default {
+    background: rgba(107, 114, 128, 0.2);
+    color: #9ca3af;
+    border: 1px solid rgba(107, 114, 128, 0.2);
+}

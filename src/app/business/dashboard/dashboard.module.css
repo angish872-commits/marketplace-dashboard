@@ -1,0 +1,119 @@
+/* Main Layout */
+.container {
+    min-height: 100vh;
+    background-color: #0f172a;
+    /* Slate 900 */
+    color: white;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header Elements */
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: rgba(15, 23, 42, 0.8);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 1rem 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.headerContent {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    width: 100%;
+}
+
+.searchBar {
+    flex: 1;
+    max-width: 28rem;
+    position: relative;
+    display: none;
+}
+
+@media (min-width: 768px) {
+    .searchBar {
+        display: block;
+    }
+}
+
+.searchInput {
+    width: 100%;
+    background: rgba(30, 41, 59, 1);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 9999px;
+    padding: 0.5rem 1rem 0.5rem 2.5rem;
+    font-size: 0.875rem;
+    color: white;
+    transition: border-color 0.2s;
+}
+
+.searchInput:focus {
+    outline: none;
+    border-color: #6366f1;
+}
+
+.searchIcon {
+    position: absolute;
+    left: 0.75rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #94a3b8;
+    width: 1rem;
+    height: 1rem;
+}
+
+.headerActions {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.notificationButton {
+    padding: 0.5rem;
+    border-radius: 9999px;
+    transition: background-color 0.2s;
+    position: relative;
+    color: white;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.notificationButton:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.notificationIcon {
+    color: #9ca3af;
+    /* gray-400 */
+}
+
+.notificationDot {
+    position: absolute;
+    top: 0.25rem;
+    right: 0.25rem;
+    width: 0.5rem;
+    height: 0.5rem;
+    background-color: #ef4444;
+    /* red-500 */
+    border-radius: 9999px;
+}
+
+/* Content Area */
+.content {
+    padding: 1rem;
+}
+
+@media (min-width: 768px) {
+    .content {
+        padding: 2rem;
+    }
+}

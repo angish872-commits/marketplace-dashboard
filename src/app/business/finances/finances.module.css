@@ -1,0 +1,147 @@
+.container {
+    min-height: 100vh;
+    background-color: #0f172a;
+    /* Slate 900 */
+    color: white;
+    padding: 2rem;
+}
+
+.backLink {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #94a3b8;
+    margin-bottom: 1.5rem;
+    transition: color 0.2s;
+}
+
+.backLink:hover {
+    color: white;
+}
+
+.backLink svg {
+    transition: transform 0.2s;
+}
+
+.backLink:hover svg {
+    transform: translateX(-4px);
+}
+
+.header {
+    margin-bottom: 1.5rem;
+}
+
+.title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: white;
+}
+
+.subtitle {
+    color: #94a3b8;
+    font-size: 0.875rem;
+}
+
+/* Stats Grid */
+.statsGrid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+@media (min-width: 768px) {
+    .statsGrid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.statCard {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 0.75rem;
+    padding: 1.5rem;
+}
+
+.statHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+}
+
+.iconWrapper {
+    padding: 0.75rem;
+    border-radius: 0.5rem;
+}
+
+.emeraldIcon {
+    background: rgba(16, 185, 129, 0.1);
+    color: #34d399;
+}
+
+.blueIcon {
+    background: rgba(59, 130, 246, 0.1);
+    color: #60a5fa;
+}
+
+.purpleIcon {
+    background: rgba(168, 85, 247, 0.1);
+    color: #c084fc;
+}
+
+.trend {
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+.trendEmerald {
+    color: #34d399;
+}
+
+.trendBlue {
+    color: #60a5fa;
+}
+
+.trendPurple {
+    color: #c084fc;
+}
+
+.statLabel {
+    color: #94a3b8;
+    font-size: 0.875rem;
+    margin-bottom: 0.25rem;
+}
+
+.statValue {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: white;
+}
+
+/* Placeholder */
+.placeholder {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 0.75rem;
+    padding: 3rem;
+    text-align: center;
+}
+
+.placeholderIcon {
+    width: 4rem;
+    height: 4rem;
+    color: #475569;
+    margin: 0 auto 1rem;
+}
+
+.placeholderTitle {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 0.5rem;
+}
+
+.placeholderText {
+    color: #94a3b8;
+}

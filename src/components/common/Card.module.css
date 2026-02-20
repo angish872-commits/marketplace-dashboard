@@ -1,0 +1,111 @@
+/* Glass Card Container */
+.card {
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--glass-border);
+    border-radius: 1.25rem;
+    padding: 1.5rem;
+    box-shadow:
+        0 4px 6px -1px rgba(100, 116, 139, 0.1),
+        0 10px 15px -3px rgba(100, 116, 139, 0.05),
+        inset 0 1px 0 rgba(255, 255, 255, 0.2);
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+/* 3D Depth on Hover */
+.card:hover {
+    transform: translateY(-4px) scale(1.005);
+    box-shadow:
+        0 20px 25px -5px rgba(100, 116, 139, 0.2),
+        0 8px 10px -6px rgba(100, 116, 139, 0.1),
+        inset 0 1px 0 rgba(255, 255, 255, 0.3);
+    z-index: 10;
+    border-color: rgba(99, 102, 241, 0.2);
+}
+
+/* Dark Mode - Slightly darker and more glow */
+@media (prefers-color-scheme: dark) {
+    .card {
+        background: rgba(15, 23, 42, 0.7);
+        border-color: rgba(255, 255, 255, 0.08);
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+    }
+
+    .card:hover {
+        box-shadow: 0 10px 30px rgba(99, 102, 241, 0.15), 0 0 20px rgba(0, 0, 0, 0.5);
+        border-color: rgba(99, 102, 241, 0.3);
+    }
+}
+
+/* Header Section */
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.title {
+    font-size: 1.125rem;
+    font-weight: 700;
+    color: var(--color-text-primary);
+    line-height: 1.3;
+}
+
+.subtitle {
+    font-size: 0.875rem;
+    color: var(--color-text-secondary);
+    font-weight: 500;
+    margin-top: 0.125rem;
+}
+
+.headerAction {
+    margin-left: 1rem;
+}
+
+/* Body Section */
+.body {
+    flex: 1;
+    position: relative;
+    z-index: 1;
+}
+
+/* Footer Section */
+.footer {
+    margin-top: 1.25rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--color-border);
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.5rem;
+}
+
+/* Shine Effect on Hover */
+.card::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 50%;
+    height: 100%;
+    background: linear-gradient(to right,
+            transparent 0%,
+            rgba(255, 255, 255, 0.05) 50%,
+            transparent 100%);
+    transform: skewX(-20deg);
+    transition: left 0.5s;
+    pointer-events: none;
+    z-index: 2;
+}
+
+.card:hover::after {
+    left: 150%;
+    transition: left 0.7s ease-out;
+}

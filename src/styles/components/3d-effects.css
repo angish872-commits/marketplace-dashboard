@@ -1,0 +1,265 @@
+/* ===================================
+   ULTRA 3D ENHANCEMENTS
+   Neon Accents • Depth Effects • 60FPS
+   =================================== */
+
+/* Neon Accent Borders */
+.neon-border-purple {
+    border: 2px solid transparent;
+    background: linear-gradient(var(--bg-dark), var(--bg-dark)) padding-box,
+                var(--gradient-neon) border-box;
+    box-shadow: var(--glow-purple);
+}
+
+.neon-border-cyan {
+    border: 2px solid transparent;
+    background: linear-gradient(var(--bg-dark), var(--bg-dark)) padding-box,
+                var(--gradient-cyber) border-box;
+    box-shadow: var(--glow-cyan);
+}
+
+/* 3D Floating Cards */
+.float-3d {
+    animation: float 6s ease-in-out infinite;
+    transform-style: preserve-3d;
+}
+
+/* Neon Text Glow */
+.text-neon-purple {
+    color: var(--neon-purple);
+    text-shadow: 0 0 10px var(--neon-purple), 0 0 20px var(--neon-purple);
+}
+
+.text-neon-cyan {
+    color: var(--neon-cyan);
+    text-shadow: 0 0 10px var(--neon-cyan), 0 0 20px var(--neon-cyan);
+}
+
+.text-neon-pink {
+    color: var(--neon-pink);
+    text-shadow: 0 0 10px var(--neon-pink), 0 0 20px var(--neon-pink);
+}
+
+/* Gradient Text */
+.text-gradient-neon {
+    background: var(--gradient-neon);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: glow-pulse 3s ease-in-out infinite;
+}
+
+.text-gradient-cyber {
+    background: var(--gradient-cyber);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Enhanced Buttons with 3D Effect */
+.btn-neon {
+    position: relative;
+    background: var(--gradient-neon);
+    border: none;
+    padding: 0.875rem 1.75rem;
+    border-radius: var(--radius-lg);
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    overflow: hidden;
+    transform-style: preserve-3d;
+    transition: all var(--transition-smooth);
+    box-shadow: var(--shadow-3d-md), var(--glow-purple);
+}
+
+.btn-neon::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+    transition: left 0.5s;
+}
+
+.btn-neon:hover {
+    transform: translateY(-4px) scale(1.05);
+    box-shadow: var(--shadow-3d-xl), var(--glow-purple);
+}
+
+.btn-neon:hover::before {
+    left: 100%;
+}
+
+.btn-neon:active {
+    transform: translateY(-2px) scale(1.02);
+}
+
+/* Cyber Button Variant */
+.btn-cyber {
+    background: var(--gradient-cyber);
+    box-shadow: var(--shadow-3d-md), var(--glow-cyan);
+}
+
+.btn-cyber:hover {
+    box-shadow: var(--shadow-3d-xl), var(--glow-cyan);
+}
+
+/* 3D Card with Parallax */
+.card-parallax {
+    transform-style: preserve-3d;
+    transition: transform var(--transition-smooth);
+}
+
+.card-parallax:hover {
+    transform: perspective(1000px) rotateY(5deg) rotateX(2deg) translateZ(20px);
+}
+
+.card-parallax .card-content {
+    transform: translateZ(30px);
+}
+
+/* Neon Divider */
+.divider-neon {
+    height: 2px;
+    background: var(--gradient-neon);
+    box-shadow: var(--glow-purple);
+    border-radius: var(--radius-full);
+}
+
+/* Glowing Icons */
+.icon-glow {
+    filter: drop-shadow(0 0 8px currentColor);
+    animation: glow-pulse 2s ease-in-out infinite;
+}
+
+/* Rainbow Progress Bar */
+.progress-rainbow {
+    height: 8px;
+    background: rgba(255,255,255,0.1);
+    border-radius: var(--radius-full);
+    overflow: hidden;
+    position: relative;
+}
+
+.progress-rainbow::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 60%;
+    background: var(--gradient-rainbow);
+    border-radius: var(--radius-full);
+    box-shadow: 0 0 20px rgba(167, 139, 250, 0.6);
+    animation: shimmer 2s linear infinite;
+}
+
+@keyframes shimmer {
+    0% { transform: translateX(-100%); }
+    100% { transform: translateX(250%); }
+}
+
+/* Depth Layers */
+.layer-1 { transform: translateZ(10px); }
+.layer-2 { transform: translateZ(20px); }
+.layer-3 { transform: translateZ(30px); }
+.layer-4 { transform: translateZ(40px); }
+
+/* Neon Badge */
+.badge-neon {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    background: rgba(168, 85, 247, 0.2);
+    border: 1px solid var(--neon-purple);
+    border-radius: var(--radius-full);
+    color: var(--neon-purple);
+    font-size: var(--text-sm);
+    font-weight: 600;
+    box-shadow: var(--glow-purple);
+    animation: pulse 2s ease-in-out infinite;
+}
+
+/* Holographic Effect */
+.holographic {
+    position: relative;
+    background: linear-gradient(135deg, 
+        rgba(168, 85, 247, 0.1) 0%,
+        rgba(6, 182, 212, 0.1) 25%,
+        rgba(16, 185, 129, 0.1) 50%,
+        rgba(251, 191, 36, 0.1) 75%,
+        rgba(249, 115, 22, 0.1) 100%
+    );
+    background-size: 200% 200%;
+    animation: holographic-shift 8s ease infinite;
+}
+
+@keyframes holographic-shift {
+    0%, 100% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+}
+
+/* Glass Card with Neon Border */
+.glass-neon {
+    background: var(--glass-bg);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--glass-shadow), inset 0 1px 0 rgba(255,255,255,0.1);
+    position: relative;
+    overflow: hidden;
+}
+
+.glass-neon::before {
+    content: '';
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    right: -2px;
+    bottom: -2px;
+    background: var(--gradient-neon);
+    border-radius: var(--radius-xl);
+    z-index: -1;
+    opacity: 0;
+    transition: opacity var(--transition-smooth);
+}
+
+.glass-neon:hover::before {
+    opacity: 0.3;
+}
+
+/* Particle Background Effect */
+.particle-bg {
+    position: relative;
+    overflow: hidden;
+}
+
+.particle-bg::before,
+.particle-bg::after {
+    content: '';
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    filter: blur(80px);
+    opacity: 0.3;
+    animation: float 15s ease-in-out infinite;
+}
+
+.particle-bg::before {
+    background: var(--neon-purple);
+    top: -150px;
+    right: -150px;
+    animation-delay: 0s;
+}
+
+.particle-bg::after {
+    background: var(--neon-cyan);
+    bottom: -150px;
+    left: -150px;
+    animation-delay: 7.5s;
+}

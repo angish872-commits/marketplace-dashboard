@@ -1,0 +1,49 @@
+.cardContent {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.iconWrapper {
+    width: 2rem;
+    height: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0.5rem;
+}
+
+.valueWrapper {
+    display: flex;
+    flex-direction: column;
+}
+
+.value {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: white;
+    line-height: 1.2;
+}
+
+.trend {
+    font-size: 0.75rem;
+    margin-top: 0.25rem;
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+}
+
+.trendUp {
+    color: #34d399;
+    /* Emerald 400 */
+}
+
+.trendDown {
+    color: #f87171;
+    /* Red 400 */
+}
+
+.trendNeutral {
+    color: #94a3b8;
+    /* Slate 400 */
+}

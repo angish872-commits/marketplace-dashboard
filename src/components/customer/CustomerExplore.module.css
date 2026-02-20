@@ -1,0 +1,311 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    animation: fadeIn 0.5s ease-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Hero Section */
+.heroSection {
+    background: linear-gradient(135deg, rgba(49, 46, 129, 0.4) 0%, rgba(88, 28, 135, 0.4) 100%);
+    border-radius: 1rem;
+    padding: 2rem;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.heroContent {
+    position: relative;
+    z-index: 10;
+}
+
+.heroTitle {
+    font-size: 2.25rem;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 0.75rem;
+}
+
+.heroSubtitle {
+    color: #d1d5db;
+    margin-bottom: 1.5rem;
+}
+
+.searchWrapper {
+    max-width: 42rem;
+    margin: 0 auto;
+    position: relative;
+}
+
+.searchIcon {
+    position: absolute;
+    left: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #94a3b8;
+    width: 1.25rem;
+    height: 1.25rem;
+}
+
+.searchInput {
+    width: 100%;
+    background: rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 9999px;
+    padding: 1rem 1rem 1rem 3rem;
+    color: white;
+    transition: border-color 0.2s;
+}
+
+.searchInput::placeholder {
+    color: #94a3b8;
+}
+
+.searchInput:focus {
+    outline: none;
+    border-color: #6366f1;
+}
+
+/* Categories */
+.categoryFilter {
+    display: flex;
+    gap: 0.75rem;
+    overflow-x: auto;
+    padding-bottom: 0.5rem;
+}
+
+.categoryBtn {
+    padding: 0.5rem 1rem;
+    border-radius: 9999px;
+    white-space: nowrap;
+    transition: all 0.2s;
+}
+
+.categoryBtnActive {
+    background: #4f46e5;
+    color: white;
+    box-shadow: 0 10px 15px -3px rgba(79, 70, 229, 0.2);
+}
+
+.categoryBtnInactive {
+    background: rgba(255, 255, 255, 0.05);
+    color: #94a3b8;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.categoryBtnInactive:hover {
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+}
+
+/* Results Header */
+.resultsHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.resultsCount {
+    color: #94a3b8;
+}
+
+.countValue {
+    color: white;
+    font-weight: 700;
+}
+
+.sortSelect {
+    background: rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: white;
+    border-radius: 0.5rem;
+    padding: 0.5rem 1rem;
+    transition: border-color 0.2s;
+}
+
+.sortSelect:focus {
+    outline: none;
+    border-color: #6366f1;
+}
+
+/* Business Grid */
+.businessGrid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+    .businessGrid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1024px) {
+    .businessGrid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.businessCard {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 1rem;
+    overflow: hidden;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.businessCard:hover {
+    background: rgba(255, 255, 255, 0.07);
+    transform: translateY(-0.5rem);
+}
+
+.cardImage {
+    position: relative;
+    height: 12rem;
+    background: linear-gradient(135deg, #334155 0%, #1e293b 100%);
+}
+
+.cardHeader {
+    position: absolute;
+    top: 0.75rem;
+    left: 0.75rem;
+    right: 0.75rem;
+    display: flex;
+    justify-content: space-between;
+}
+
+.statusBadge {
+    padding: 0.25rem 0.75rem;
+    border-radius: 9999px;
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+.statusOpen {
+    background: rgba(34, 197, 94, 0.2);
+    color: #4ade80;
+}
+
+.statusClosed {
+    background: rgba(239, 68, 68, 0.2);
+    color: #f87171;
+}
+
+.favoriteBtn {
+    width: 2.25rem;
+    height: 2.25rem;
+    border-radius: 9999px;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s;
+}
+
+.favoriteBtn:hover {
+    background: #ef4444;
+}
+
+.cardContent {
+    padding: 1.25rem;
+}
+
+.businessName {
+    font-size: 1.125rem;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 0.25rem;
+}
+
+.businessCategory {
+    font-size: 0.875rem;
+    color: #94a3b8;
+    margin-bottom: 0.75rem;
+}
+
+.businessMeta {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    font-size: 0.875rem;
+}
+
+.metaItem {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    color: #94a3b8;
+}
+
+.ratingWrapper {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+}
+
+.starIcon {
+    color: #facc15;
+    fill: #facc15;
+}
+
+.ratingValue {
+    font-weight: 700;
+    color: white;
+}
+
+.reviewsCount {
+    color: #94a3b8;
+}
+
+.priceLevel {
+    color: #818cf8;
+    font-weight: 500;
+}
+
+.cardActions {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.bookBtn {
+    flex: 1;
+    background: #4f46e5;
+    color: white;
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+    font-weight: 500;
+    transition: background 0.2s;
+}
+
+.bookBtn:hover {
+    background: #4338ca;
+}
+
+.viewBtn {
+    padding: 0.5rem 1rem;
+    background: rgba(255, 255, 255, 0.05);
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 0.5rem;
+    transition: background 0.2s;
+}
+
+.viewBtn:hover {
+    background: rgba(255, 255, 255, 0.1);
+}

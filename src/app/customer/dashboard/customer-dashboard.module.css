@@ -1,0 +1,255 @@
+.layout {
+    min-height: 100vh;
+    background-color: #0f172a;
+    /* Slate 900 */
+    color: white;
+    display: flex;
+}
+
+/* Sidebar */
+.sidebar {
+    background: rgba(15, 23, 42, 0.5);
+    /* Slate 900 / 0.5 */
+    border-right: 1px solid rgba(255, 255, 255, 0.1);
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    position: sticky;
+    top: 0;
+    overflow: hidden;
+    transition: width 0.3s;
+}
+
+.sidebarOpen {
+    width: 16rem;
+}
+
+.sidebarClosed {
+    width: 0;
+}
+
+/* User Profile in Sidebar */
+.userProfile {
+    padding: 1.5rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.userInfo {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.userAvatar {
+    width: 3rem;
+    height: 3rem;
+    border-radius: 9999px;
+    background: linear-gradient(135deg, #6366f1 0%, #9333ea 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.125rem;
+    font-weight: 700;
+    color: white;
+    flex-shrink: 0;
+}
+
+.userDetails {
+    flex: 1;
+    min-width: 0;
+}
+
+.userName {
+    font-weight: 700;
+    color: white;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    margin: 0;
+}
+
+.userEmail {
+    font-size: 0.75rem;
+    color: #94a3b8;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    margin: 0;
+}
+
+/* Navigation */
+.nav {
+    flex: 1;
+    padding: 1rem;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.navItem {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.75rem 1rem;
+    border-radius: 0.75rem;
+    transition: all 0.2s;
+    text-align: left;
+}
+
+.navItemActive {
+    background: #4f46e5;
+    color: white;
+    box-shadow: 0 10px 15px -3px rgba(79, 70, 229, 0.2);
+}
+
+.navItemInactive {
+    color: #94a3b8;
+}
+
+.navItemInactive:hover {
+    background: rgba(255, 255, 255, 0.05);
+    color: white;
+}
+
+.navLabel {
+    font-weight: 500;
+}
+
+/* Logout */
+.logoutWrapper {
+    padding: 1rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.logoutBtn {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.75rem 1rem;
+    border-radius: 0.75rem;
+    color: #f87171;
+    transition: background 0.2s;
+}
+
+.logoutBtn:hover {
+    background: rgba(239, 68, 68, 0.1);
+}
+
+/* Main Content */
+.main {
+    flex: 1;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header */
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: rgba(15, 23, 42, 0.8);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 1rem;
+}
+
+@media (min-width: 768px) {
+    .header {
+        padding: 1.5rem;
+    }
+}
+
+.headerContent {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.menuToggle {
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+    transition: background 0.2s;
+    color: white;
+}
+
+.menuToggle:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+@media (min-width: 1024px) {
+    .menuToggle {
+        display: none;
+    }
+}
+
+.spacer {
+    flex: 1;
+}
+
+.headerActions {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.notificationBtn {
+    padding: 0.5rem;
+    border-radius: 9999px;
+    position: relative;
+    transition: background 0.2s;
+    color: #94a3b8;
+}
+
+.notificationBtn:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.badge {
+    position: absolute;
+    top: 0.25rem;
+    right: 0.25rem;
+    width: 0.5rem;
+    height: 0.5rem;
+    background: #ef4444;
+    border-radius: 9999px;
+}
+
+/* Content Area */
+.contentArea {
+    padding: 1rem;
+}
+
+@media (min-width: 768px) {
+    .contentArea {
+        padding: 2rem;
+    }
+}
+
+/* Placeholders */
+.placeholder {
+    text-align: center;
+    padding: 5rem 0;
+}
+
+.placeholderIcon {
+    margin: 0 auto 1rem;
+    color: #4b5563;
+    width: 4rem;
+    height: 4rem;
+}
+
+.placeholderTitle {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 0.5rem;
+}
+
+.placeholderText {
+    color: #94a3b8;
+}
